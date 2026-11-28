@@ -17,6 +17,4 @@ services:
       - /mnt/externaldisk1/sync/Camera/Camera:/source/Camera:ro
       - /mnt/externaldisk1/sync/Recuerdos:/target:rw
       - /mnt/externaldisk1/sync/Pictures/Screenshots:/source/Screenshots:ro
-    labels:
-      - com.centurylinklabs.watchtower.enable=false
 networks: {}
