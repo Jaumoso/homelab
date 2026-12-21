@@ -9,7 +9,7 @@ services:
     image: redis:8-alpine
     container_name: dawarich_redis
     command: |
-      redis-server --save 900 1 --save 300 10 --appendonly no
+      redis-server --save 3600 1 --appendonly no
     networks:
       - dawarich
     volumes:
@@ -19,8 +19,7 @@ services:
       test:
         - CMD
         - redis-cli
-        - --raw
-        - incr
+        - -e
         - ping
       interval: 10s
       retries: 5
